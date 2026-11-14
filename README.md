@@ -16,11 +16,8 @@ Java устанавливать не требуется — приложение
 
 | Операционная система | Тип сборки | Файл для загрузки |
 | :--- | :--- | :--- |
-| **Windows 10 / 11** (64-bit) | Инсталлятор (`.exe`) | [👉 Скачать PrintQuote 3D 1.0.0-beta.exe](https://github.com/ksenom3/PrintQuoteRelease/releases/download/beta/PrintQuote.3D-1.0.0-beta.exe) |
-| **Windows 10 / 11** (64-bit) | Инсталлятор (`.msi`) | [👉 Скачать PrintQuote 3D 1.0.0-beta.msi](https://github.com/ksenom3/PrintQuoteRelease/releases/download/beta/PrintQuote.3D-1.0.0-beta.msi) |
-| **Windows 10 / 11** (64-bit) | Портативная версия (`.zip`) | [👉 Скачать PrintQuote 3D 1.0.0-beta.zip](https://github.com/ksenom3/PrintQuoteRelease/releases/download/beta/PrintQuote.3D-1.0.0-beta.zip) |
-| **macOS** (Apple Silicon / Intel) | Установщик (`.dmg`) | [👉 Скачать PrintQuote 3D 1.0.0-beta.dmg](https://github.com/ksenom3/PrintQuoteRelease/releases/download/beta/PrintQuote.3D-1.0.0-beta.dmg) |
-| **macOS** (Apple Silicon / Intel) | Установщик (`.pkg`) | [👉 Скачать PrintQuote 3D 1.0.0-beta.pkg](https://github.com/ksenom3/PrintQuoteRelease/releases/download/beta/PrintQuote.3D-1.0.0-beta.pkg) |
+| **Windows 10 / 11** (64-bit) | Инсталлятор (`.exe`) | [👉 Скачать PrintQuote 3D 1.1.0-beta.exe](https://github.com/ksenom3/PrintQuoteRelease/releases/download/beta/PrintQuote-3D-1.1.0-beta.exe) |
+| **macOS** (Apple Silicon / Intel) | Установщик (`.dmg`) | [👉 Скачать PrintQuote 3D 1.0.0-beta.dmg](https://github.com/ksenom3/PrintQuoteRelease/releases/download/beta/PrintQuote-3D-1.1.0-beta.dmg) |
 
 *(Если ссылки ведут на Releases, скачайте нужный файл в блоке **Assets** внизу страницы релиза).*
 
